@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ceip-capitulaciones-v8-b2612310010';
+const CACHE_NAME = 'ceip-capitulaciones-v8-b2612301851';
 const urlsToCache = [
   './',
   './index.html',
