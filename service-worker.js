@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ceip-capitulaciones-v7-b2611241145';
+const CACHE_NAME = 'ceip-capitulaciones-v8-b2612302230';
 const urlsToCache = [
   './',
   './index.html',
@@ -14,7 +14,11 @@ const urlsToCache = [
   './icon-152.png',
   './icon-180.png',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './img/colegio.png',
+  './img/portal3d.webp',
+  './img/portal3d-m.webp',
+  './img/juegos3d.webp?v=1'
 ];
 
 // Instalación del Service Worker
