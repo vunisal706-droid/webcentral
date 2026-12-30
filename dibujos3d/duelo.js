@@ -1,0 +1,2 @@
+const BD=[-6.7,6.7,8.9,-.5];
+HOJAS.duelo=()=>{VIEJO={mundo:0,barro:.6,k:.6};window.PD=[];return tira([()=>{const G=new T.Group;const a=fiero('E',{gb:[-1.5,-.72,2.74]});VIEJO.k=.25;const b=fiero('C',{gb:[-1.5,-.72,2.74]});const A=new T.Group,B=new T.Group;A.add(a);B.add(b);B.scale.x=-1;A.position.set(-3.32,0,.9);B.position.set(3.32,0,-.9);G.add(A,B);G.updateMatrixWorld(true);PD=[marca(A,BD,1000,701),marca(B,BD,1000,701)];return G}],1000,701,BD,1.05)};
